@@ -1,11 +1,16 @@
 # Time Atlas Documentation
-This repository serves as a central point for all documentation related to the Time Atlas platform.
+
+## OpenAPI Specification
+https://api.timeatlas.eu/v1/documentation
+
+## JSON Schemas
+https://github.com/epfl-timemachine/time-atlas-json-schema
 
 ## Data
-Repository: https://github.com/epfl-timemachine/time-atlas-data-production
+https://github.com/epfl-timemachine/time-atlas-data-production
 
 ## Backend application
-Repository: https://github.com/epfl-timemachine/time-atlas-backend
+https://github.com/epfl-timemachine/time-atlas-backend
 
 ## Frontend application
-Repository: https://github.com/epfl-timemachine/time-atlas-frontend
+https://github.com/epfl-timemachine/time-atlas-frontend
