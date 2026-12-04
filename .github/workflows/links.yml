@@ -1,0 +1,19 @@
+name: Links
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 6 * * 1'
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that the guide index lists every guide
+        run: python3 scripts/guides/check-index.py
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --include-fragments --exclude-path scripts/guides/node_modules './**/*.md'
